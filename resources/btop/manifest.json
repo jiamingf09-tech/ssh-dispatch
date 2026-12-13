@@ -1,0 +1,24 @@
+{
+  "version": "latest-direct",
+  "fetchedAt": "2026-12-13T03:34:41.717Z",
+  "archives": {
+    "x86_64": {
+      "filename": "btop-x86_64-linux-musl.tar.gz",
+      "originalName": "btop-x86_64-unknown-linux-musl.tar.gz",
+      "compression": "gzip",
+      "tarExtractFlag": "-xzf",
+      "size": 1068255,
+      "sha256": "af589cf82cc9ea9c29ce050b9239a13bef2d1492256d476156e1054a42ce89ad",
+      "sourceUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/365005377/73c04f19-fb38-4933-afaf-eee08fdc6ef6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T04%3A26%3A13Z&rscd=attachment%3B+filename%3Dbtop-x86_64-unknown-linux-musl.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T03%3A25%3A40Z&ske=2026-12-13T04%3A26%3A13Z&sks=b&skv=2018-11-09&sig=o3LkoC5aZ4PtsBlQKjnq09OqABKC3ANKQwaVx83y7tc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEzMzE4MywibmJmIjoxNzk3MTMyODgzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.QDBNMpb3QX2ZvsETfIRJb65BuTd5-H0cIISPh0K1L7w&response-content-disposition=attachment%3B%20filename%3Dbtop-x86_64-unknown-linux-musl.tar.gz&response-content-type=application%2Foctet-stream"
+    },
+    "aarch64": {
+      "filename": "btop-aarch64-linux-musl.tar.gz",
+      "originalName": "btop-aarch64-unknown-linux-musl.tar.gz",
+      "compression": "gzip",
+      "tarExtractFlag": "-xzf",
+      "size": 973166,
+      "sha256": "95328e26ab08f42033af26628e2d169206a5a420f35669ce17459ef85114c14c",
+      "sourceUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/365005377/10dd3de9-ddad-4168-b962-1c1b52a01a46?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-13T04%3A26%3A12Z&rscd=attachment%3B+filename%3Dbtop-aarch64-unknown-linux-musl.tar.gz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-13T03%3A26%3A08Z&ske=2026-12-13T04%3A26%3A12Z&sks=b&skv=2018-11-09&sig=wOj2Q0EKxKmjotPtQ2JfezYA7UZKWDSi%2Bi2c6%2BXaZqw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzEzMzE4NSwibmJmIjoxNzk3MTMyODg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Q4nk_Z2Fcm3uJ6ppqaNVSEFs626jt_wVueQfO9oF1iI&response-content-disposition=attachment%3B%20filename%3Dbtop-aarch64-unknown-linux-musl.tar.gz&response-content-type=application%2Foctet-stream"
+    }
+  }
+}

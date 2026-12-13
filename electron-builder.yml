@@ -1,0 +1,28 @@
+appId: com.sshdispatch.desktop
+productName: SSH-Dispatch
+asar: false
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - bin/**/*
+  - package.json
+extraResources:
+  - from: resources/btop
+    to: btop
+mac:
+  icon: build/icon.icns
+  category: public.app-category.developer-tools
+  identity: null
+  hardenedRuntime: false
+  target:
+    - target: dmg
+      arch:
+        - arm64
+    - target: zip
+      arch:
+        - arm64
+dmg:
+  title: SSH-Dispatch ${version} (Apple Silicon)
+  artifactName: SSH-Dispatch-${version}-arm64.${ext}
